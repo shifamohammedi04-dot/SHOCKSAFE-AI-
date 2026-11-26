@@ -1,0 +1,6 @@
+{
+  "name": "SHOCKSAFE AI",
+  "description": "Intelligent Electrical Hazard Detection and Voice Alert System — simulated IoT voltage, current, and proximity monitoring dashboard with instant voice and acoustic warnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
